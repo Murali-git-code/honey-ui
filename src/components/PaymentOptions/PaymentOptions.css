@@ -1,0 +1,30 @@
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.payment-options button {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.one-time {
+  background: white;
+  color: black;
+}
+
+.subscribe {
+  background: #fef6e4;
+  color: #d17b00;
+  border-color: #f5d28a;
+}
+
+.payment-options button:hover {
+  border-color: black;
+}

@@ -1,0 +1,38 @@
+.bundle {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.bundle h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 5px;
+}
+
+.new-price {
+  font-weight: bold;
+  color: green;
+}
+
+.bundle-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.bundle-btn:hover {
+  background: #333;
+}

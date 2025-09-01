@@ -1,0 +1,28 @@
+.gallery {
+  flex: 1;
+}
+
+.main-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+}
+
+.thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.thumbnails img {
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  transition: transform 0.2s ease;
+}
+
+.thumbnails img:hover {
+  transform: scale(1.05);
+}
